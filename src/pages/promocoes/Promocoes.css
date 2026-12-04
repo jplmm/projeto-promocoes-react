@@ -1,0 +1,12 @@
+.filtros { display: flex; gap: 12px; margin-bottom: 22px; }
+.filtros input, .filtros select { background: #1c1b1a; color: var(--text-h); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; font-size: 15px; min-height: 46px; }
+.filtros input { flex: 1; min-width: 0; }
+.filtros select { min-width: 190px; }
+.aviso-promocao { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; background: #251b15; border: 1px solid var(--accent); border-radius: 12px; padding: 16px 18px; margin-bottom: 22px; }
+.aviso-promocao p { flex: 1 1 260px; line-height: 1.5; }
+.sem-resultados { text-align: center; color: var(--text); background: #1c1b1a; border: 1px dashed var(--border); border-radius: 12px; padding: 40px 20px; }
+@media (max-width: 540px) {
+    .filtros { flex-direction: column; }
+    .filtros select { width: 100%; }
+    .aviso-promocao .btn { width: 100%; }
+}

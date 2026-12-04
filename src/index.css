@@ -1,0 +1,19 @@
+:root {
+    font-family: system-ui, 'Segoe UI', Arial, sans-serif;
+    color: #f5f2ee;
+    background: #101010;
+    color-scheme: dark;
+    --text: #bdb7b0;
+    --text-h: #f5f2ee;
+    --bg: #101010;
+    --border: #38322e;
+    --accent: #ff843d;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+#root { min-height: 100vh; }
+h1, h2, p { margin: 0; }
+a { color: var(--accent); }
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
